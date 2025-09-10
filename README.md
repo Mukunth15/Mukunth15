@@ -2,9 +2,8 @@ https://github.com/Mukunth15/Mukunth15
 # Hi there, I'm Mukunth
 I'm  passionate about building web applications and learning new technologies.
 ## 🚀 About Me
-- 🔭 I’m currently studying in **psg college of technology** 
-- 🌱 I’m currently learning java and python 
 - 👯 Pursuing **BSc in Computer Systems and Design** at **PSG College of Technology**.
+- 🌱 I’m currently learning java and python 
 - 📫 How to reach me: pvmukunth1@gmail.com
 - ⚡ Fun fact: I am a table tennis player
 ## 🛠️ Skills
